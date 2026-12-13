@@ -66,10 +66,10 @@ The dashboard includes the following key performance indicators:
 
 The Power BI dashboard contains four analytical sections:
 
-1. ![Sales & Profit Overview] (dashboard/AMAZON%20DASHBOARD/sales_profit.png)
-2. ![Category & Product Analysis] (dashboard/AMAZON%20DASHBOARD/catergory_analysis.png)
-3. ![Order Status & Revenue Loss] (dashboard/AMAZON%20DASHBOARD/order_status.png)
-4. ![Payment, Fulfillment & Geographic Performance] (dashboard/AMAZON%20DASHBOARD/payment_geo.png)
+1. ![Sales & Profit Overview](dashboard/AMAZON%20DASHBOARD/sales_profit.png)
+2. ![Category & Product Analysis](dashboard/AMAZON%20DASHBOARD/catergory_analysis.png)
+3. ![Order Status & Revenue Loss](dashboard/AMAZON%20DASHBOARD/order_status.png)
+4. ![Payment, Fulfillment & Geographic Performance](dashboard/AMAZON%20DASHBOARD/payment_geo.png)
 
 ## 6. Key Findings
 
